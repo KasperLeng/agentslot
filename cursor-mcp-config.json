@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agentslot": {
+      "url": "http://localhost:3001/mcp",
+      "name": "agentslot",
+      "description": "AgentSlot context vault MCP server"
+    }
+  }
+}

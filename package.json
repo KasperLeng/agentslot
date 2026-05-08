@@ -1,0 +1,11 @@
+{
+  "name": "agentslot",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix mcp-server\" \"npm run dev --prefix client\"",
+    "install:all": "npm i && npm i --prefix mcp-server && npm i --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
